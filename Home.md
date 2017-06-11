@@ -1,1 +1,1 @@
-Welcome to the LP_PuLP wiki!
+This small project is aimed as a tutorial to understand how formulate and solve linear programming with PuLP/python
