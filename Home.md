@@ -1,4 +1,4 @@
-This small project is aimed as a tutorial to understand how formulate and solve linear programming with PuLP/python
+This small project is aimed as a tutorial to understand how to formulate and solve linear programming with PuLP/python
 
 # Contents:
 1. [Introduction to a basic LP problem](https://github.com/t3pleni9/LP_PuLP/blob/master/Docs/LP-in-pulp-basic-example.md)  
